@@ -1,7 +1,5 @@
 # Banking System
 
-**Time box:** about 90 minutes
-
 **Why this one:** it's the four-level format of the Anthropic CodeSignal assessment, and banking is a classic in it. It shows you can design state that survives changing requirements, keep invariants true when events fire on a clock, and refactor quickly while the timer runs.
 
 ## What we're trying to achieve
